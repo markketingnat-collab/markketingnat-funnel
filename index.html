@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Markketing.nat | Marketing Digital con IA para Empresas B2B</title>
+  <meta name="description" content="Transforma tu empresa con inteligencia artificial. Funnels, automatizaciones, agentes IA y consultoría B2B para escalar resultados de forma sostenible."/>
+  <meta property="og:title" content="Markketing.nat — Marketing Digital con IA"/>
+  <meta property="og:description" content="Optimiza tus operaciones con IA. Funnels de alta conversión, automatizaciones y agentes inteligentes para empresas B2B."/>
+  <meta property="og:url" content="https://www.markketingnat.com"/>
+  <link rel="icon" type="image/png" href="logo.png"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <!-- Calendly widget -->
+  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet"/>
+  <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════
+     FLOATING WHATSAPP
+══════════════════════════════════════ -->
+<a href="https://wa.me/51954470307?text=Hola%2C%20quiero%20conocer%20m%C3%A1s%20sobre%20los%20servicios%20de%20Markketing.nat"
+   target="_blank" rel="noopener" class="float-wa" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+    <path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.855L.057 23.885a.5.5 0 0 0 .602.619l6.204-1.629A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 0 1-5.025-1.381l-.36-.214-3.732.98.997-3.646-.235-.374A9.818 9.818 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/>
+  </svg>
+</a>
+
+<!-- ══════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════ -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <img src="logo.png" alt="Markketing.nat Logo"/>
+      <span class="nav-logo-text">Markketing.nat</span>
+    </a>
+    <div class="nav-links">
+      <a href="#servicios">Servicios</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#resultados">Resultados</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="nav-cta">
+      <a href="#contacto" class="btn btn-primary">Diagnóstico Gratuito</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#servicios" onclick="closeMobile()">Servicios</a>
+  <a href="#proceso" onclick="closeMobile()">Proceso</a>
+  <a href="#resultados" onclick="closeMobile()">Resultados</a>
+  <a href="#faq" onclick="closeMobile()">FAQ</a>
+  <a href="#contacto" onclick="closeMobile()" class="btn btn-primary" style="text-align:center;margin-top:8px">Diagnóstico Gratuito</a>
+</div>
+
+<!-- ══════════════════════════════════════
+     HERO
+══════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-orb hero-orb-1"></div>
+  <div class="hero-orb hero-orb-2"></div>
+  <div class="hero-orb hero-orb-3"></div>
+  <div class="hero-content">
+    <div class="hero-text">
+      <span class="tag accent">🚀 Consultoría B2B con Inteligencia Artificial</span>
+      <h1>Transforma tu empresa.<br/>Crece con <span>IA</span> de forma<br/>sostenible.</h1>
+      <p>Automatizamos tu marketing, potenciamos tus ventas y digitalizamos tus operaciones con inteligencia artificial. Resultados medibles desde el primer mes.</p>
+      <div class="hero-actions">
+        <a href="#" class="btn btn-lime btn-lg" onclick="Calendly.initPopupWidget({url:'https://calendly.com/markketing-nat/30min'});return false;">Solicita tu Diagnóstico Gratis →</a>
+        <a href="#servicios" class="btn btn-secondary btn-lg">Ver Servicios</a>
+      </div>
+      <div class="hero-trust">
+        <div class="hero-trust-item">
+          <div>
+            <div class="hero-trust-num">+200%</div>
+            <span>Leads generados</span>
+          </div>
+        </div>
+        <div class="hero-trust-item">
+          <div>
+            <div class="hero-trust-num">3×</div>
+            <span>ROI promedio</span>
+          </div>
+        </div>
+        <div class="hero-trust-item">
+          <div>
+            <div class="hero-trust-num">-60%</div>
+            <span>Tiempo operativo</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual anim-float">
+      <div class="hero-card hero-card-main">
+        <p style="color:rgba(255,255,255,0.5);font-size:.8rem;margin-bottom:6px">DASHBOARD — FUNNEL IA</p>
+        <p style="color:#fff;font-weight:700;font-size:1.05rem">Conversiones este mes</p>
+        <div class="hero-chart">
+          <div class="hero-chart-bar" style="height:35%"></div>
+          <div class="hero-chart-bar" style="height:50%"></div>
+          <div class="hero-chart-bar active" style="height:60%"></div>
+          <div class="hero-chart-bar" style="height:55%"></div>
+          <div class="hero-chart-bar active" style="height:72%"></div>
+          <div class="hero-chart-bar highlight" style="height:88%"></div>
+          <div class="hero-chart-bar highlight" style="height:95%"></div>
+        </div>
+        <div class="hero-metric-grid">
+          <div class="hero-metric"><div class="num">847</div><div class="lbl">Leads capturados</div></div>
+          <div class="hero-metric"><div class="num">68%</div><div class="lbl">Tasa de apertura</div></div>
+          <div class="hero-metric"><div class="num">23%</div><div class="lbl">Conv. a venta</div></div>
+          <div class="hero-metric"><div class="num">4.2×</div><div class="lbl">ROAS actual</div></div>
+        </div>
+      </div>
+      <div class="hero-card-floating">
+        <div class="hcf-label">Agente IA activo</div>
+        <div class="hcf-val">24/7 Online ✓</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     TRUST STRIP
+══════════════════════════════════════ -->
+<div id="trust-strip">
+  <div class="trust-strip-inner container">
+    <span class="trust-strip-label">Tecnologías que integramos:</span>
+    <div class="trust-strip-divider"></div>
+    <div class="trust-badges">
+      <div class="trust-badge">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+        OpenAI GPT-4
+      </div>
+      <div class="trust-badge">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m21 16-4 4-4-4"/><path d="M17 20V4"/><path d="m3 8 4-4 4 4"/><path d="M7 4v16"/></svg>
+        n8n Automation
+      </div>
+      <div class="trust-badge">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="14" x="2" y="5" rx="2"/><path d="M2 10h20"/></svg>
+        HubSpot CRM
+      </div>
+      <div class="trust-badge">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        ActiveCampaign
+      </div>
+      <div class="trust-badge">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        Make / Zapier
+      </div>
+      <div class="trust-badge">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        Chatbots IA
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     PAIN
+══════════════════════════════════════ -->
+<section id="pain" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="tag">El problema real</span>
+      <h2>¿Tu empresa sigue operando sin IA?</h2>
+      <p>Las empresas que no adoptan inteligencia artificial en sus operaciones de marketing ya están perdiendo terreno frente a sus competidores.</p>
+    </div>
+    <div class="pain-grid">
+      <div class="pain-item reveal">
+        <svg class="pain-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/>
+          <path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+        </svg>
+        <h3>Leads sin sistema de nurturing</h3>
+        <p>El 79% de los leads nunca se convierten en clientes por falta de seguimiento automatizado e inteligente post-captura.</p>
+      </div>
+      <div class="pain-item reveal reveal-delay-1">
+        <svg class="pain-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+        </svg>
+        <h3>Tiempo perdido en tareas manuales</h3>
+        <p>Los equipos de marketing dedican el 60% de su tiempo a tareas repetitivas que un agente IA puede resolver en segundos.</p>
+      </div>
+      <div class="pain-item reveal reveal-delay-2">
+        <svg class="pain-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/>
+          <line x1="6" y1="20" x2="6" y2="14"/><line x1="2" y1="20" x2="22" y2="20"/>
+        </svg>
+        <h3>Inversión sin claridad de ROI</h3>
+        <p>Sin automatización e IA, es imposible medir, optimizar y escalar tu inversión en marketing de forma sostenible y predecible.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     SOLUTION
+══════════════════════════════════════ -->
+<section id="solucion" class="section">
+  <div class="container">
+    <div class="solution-inner">
+      <div class="solution-text reveal">
+        <span class="tag">La solución Markketing.nat</span>
+        <h2>Un ecosistema de IA diseñado para escalar tu negocio</h2>
+        <p>Combinamos estrategia de marketing, automatización inteligente y tecnología IA en un sistema que trabaja por tu empresa las 24 horas, los 7 días de la semana.</p>
+        <div class="solution-check">
+          <div class="solution-check-item">
+            <div class="solution-check-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <div><strong>Funnels de alta conversión</strong> diseñados con IA para cada etapa del journey</div>
+          </div>
+          <div class="solution-check-item">
+            <div class="solution-check-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <div><strong>Agentes IA híbridos</strong> (bot + humano) para atención y gestión continua</div>
+          </div>
+          <div class="solution-check-item">
+            <div class="solution-check-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <div><strong>Automatización del journey completo:</strong> captura → nurturing → cierre</div>
+          </div>
+          <div class="solution-check-item">
+            <div class="solution-check-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <div><strong>Dashboards en tiempo real</strong> para decisiones basadas en datos, no intuición</div>
+          </div>
+        </div>
+        <a href="#contacto" class="btn btn-primary" style="margin-top:36px">Empezar ahora →</a>
+      </div>
+      <div class="solution-visual reveal reveal-delay-2">
+        <div class="sol-flow">
+          <div class="sol-flow-item">
+            <div class="sol-flow-dot">01</div>
+            <div class="sol-flow-text">
+              <h4>Captura inteligente de leads</h4>
+              <p>Funnels optimizados + formularios IA que segmentan automáticamente cada prospecto entrante.</p>
+            </div>
+          </div>
+          <div class="sol-flow-item">
+            <div class="sol-flow-dot">02</div>
+            <div class="sol-flow-text">
+              <h4>Nurturing automatizado</h4>
+              <p>Secuencias de email, WhatsApp y contenido personalizadas por comportamiento del lead en tiempo real.</p>
+            </div>
+          </div>
+          <div class="sol-flow-item">
+            <div class="sol-flow-dot">03</div>
+            <div class="sol-flow-text">
+              <h4>Cierre con agentes IA</h4>
+              <p>Chatbots entrenados en tu propuesta de valor que califican, responden y agendan reuniones 24/7.</p>
+            </div>
+          </div>
+          <div class="sol-flow-item">
+            <div class="sol-flow-dot">04</div>
+            <div class="sol-flow-text">
+              <h4>Análisis y optimización continua</h4>
+              <p>El sistema aprende y se ajusta automáticamente para maximizar conversiones semana a semana.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     SERVICES
+══════════════════════════════════════ -->
+<section id="servicios" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="tag">Nuestros Servicios</span>
+      <h2>Todo lo que necesitas para liderar con IA</h2>
+      <p>Tres pilares estratégicos integrados en un sistema cohesivo de crecimiento digital.</p>
+    </div>
+    <div class="services-tabs">
+      <button class="service-tab active" onclick="switchTab(this,'tab-marketing')">📣 Marketing Digital</button>
+      <button class="service-tab" onclick="switchTab(this,'tab-herramientas')">🤖 Herramientas IA</button>
+      <button class="service-tab" onclick="switchTab(this,'tab-b2b')">🏢 Servicios B2B</button>
+    </div>
+
+    <!-- TAB 1: Marketing Digital -->
+    <div id="tab-marketing" class="services-panel active reveal">
+      <div class="service-card">
+        <div class="service-card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+        </div>
+        <h3>Creación de Contenido con IA</h3>
+        <p>Generamos contenido de alto impacto para tus redes, blog y campañas usando modelos de IA avanzados entrenados en tu marca y audiencia.</p>
+        <span class="service-card-tag">Copywriting IA · Video Scripts · Diseño</span>
+      </div>
+      <div class="service-card">
+        <div class="service-card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        </div>
+        <h3>Funnels de Venta Automáticos</h3>
+        <p>Diseñamos y activamos embudos de alta conversión que capturan, nutren y convierten prospectos en clientes de forma totalmente automatizada.</p>
+        <span class="service-card-tag">Landing Pages · Email Sequences · CRM</span>
+      </div>
+      <div class="service-card">
+        <div class="service-card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 4s-2.5 2.5-10 2.5S2 4 2 4v16s2.5-2.5 10-2.5 10 2.5 10 2.5V4z"/></svg>
+        </div>
+        <h3>Gestión de Redes Sociales</h3>
+        <p>Planificación, publicación y análisis de redes sociales con IA: calendarios editoriales, engagement automatizado y reportes de rendimiento.</p>
+        <span class="service-card-tag">Instagram · LinkedIn · Meta Ads</span>
+      </div>
+    </div>
+
+    <!-- TAB 2: Herramientas IA -->
+    <div id="tab-herramientas" class="services-panel reveal">
+      <div class="service-card">
+        <div class="service-card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+        </div>
+        <h3>Agentes IA Personalizados</h3>
+        <p>Construimos agentes de inteligencia artificial entrenados en tu negocio para atención al cliente, ventas, soporte y coordinación operativa 24/7.</p>
+        <span class="service-card-tag">Chatbots · Voice AI · Multi-canal</span>
+      </div>
+      <div class="service-card">
+        <div class="service-card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m21 16-4 4-4-4"/><path d="M17 20V4"/><path d="m3 8 4-4 4 4"/><path d="M7 4v16"/></svg>
+        </div>
+        <h3>Automatizaciones IA</h3>
+        <p>Eliminamos procesos manuales y repetitivos con flujos de automatización inteligentes construidos en n8n, Make o Zapier integrados a tu stack actual.</p>
+        <span class="service-card-tag">n8n · Make · Zapier · APIs</span>
+      </div>
+      <div class="service-card">
+        <div class="service-card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        </div>
+        <h3>Aplicaciones IA a Medida</h3>
+        <p>Desarrollamos mini-apps y herramientas web inteligentes que resuelven un problema específico de tu operación de forma eficiente y escalable.</p>
+        <span class="service-card-tag">Dashboards · GPT Apps · Integraciones</span>
+      </div>
+    </div>
+
+    <!-- TAB 3: Servicios B2B -->
+    <div id="tab-b2b" class="services-panel reveal">
+      <div class="service-card">
+        <div class="service-card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+        </div>
+        <h3>Consultoría de Negocios Digitales</h3>
+        <p>Diagnosticamos tu empresa, identificamos oportunidades de mejora e implementamos una hoja de ruta digital con IA adaptada a tu industria y objetivos.</p>
+        <span class="service-card-tag">Diagnóstico · Roadmap · KPIs</span>
+      </div>
+      <div class="service-card">
+        <div class="service-card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        </div>
+        <h3>Diseño de Flujo Frontend y Backend</h3>
+        <p>Arquitecturamos y construimos los flujos tecnológicos completos: desde la experiencia del usuario hasta la lógica de backend, APIs e integraciones.</p>
+        <span class="service-card-tag">UX/UI · APIs · Bases de datos</span>
+      </div>
+      <div class="service-card">
+        <div class="service-card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3>Transformación y Sostenibilidad</h3>
+        <p>Te acompañamos en la transición hacia operaciones híbridas (bot + humano) que reducen costos operativos y garantizan escalabilidad a largo plazo.</p>
+        <span class="service-card-tag">Change Mgmt · Escalabilidad · IA Ops</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     PROCESS
+══════════════════════════════════════ -->
+<section id="proceso" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="tag">Cómo trabajamos</span>
+      <h2>De cero a resultados en 3 pasos</h2>
+      <p>Un proceso ágil, transparente y orientado a resultados desde el día uno.</p>
+    </div>
+    <div class="process-steps">
+      <div class="process-step reveal">
+        <div class="process-num">01</div>
+        <h3>Diagnóstico Estratégico</h3>
+        <p>Analizamos tu empresa, tu mercado y tu competencia para identificar las oportunidades de mayor impacto con IA. Totalmente gratuito.</p>
+      </div>
+      <div class="process-step reveal reveal-delay-2">
+        <div class="process-num">02</div>
+        <h3>Diseño del Sistema</h3>
+        <p>Co-creamos contigo el ecosistema IA personalizado: funnels, agentes, automatizaciones y dashboards alineados a tus objetivos de negocio.</p>
+      </div>
+      <div class="process-step reveal reveal-delay-3">
+        <div class="process-num">03</div>
+        <h3>Implementación y Acompañamiento</h3>
+        <p>Ejecutamos, lanzamos y optimizamos continuamente. Te formamos y acompañamos para que tu equipo sea autónomo con la tecnología.</p>
+      </div>
+    </div>
+    <div class="text-center" style="margin-top:48px">
+      <a href="#" class="btn btn-primary btn-lg reveal" onclick="Calendly.initPopupWidget({url:'https://calendly.com/markketing-nat/30min'});return false;">Comenzar mi diagnóstico gratuito →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     RESULTS / STATS
+══════════════════════════════════════ -->
+<section id="resultados" class="section">
+  <div class="container">
+    <div class="results-inner">
+      <span class="tag" style="background:rgba(208,235,12,.15);border-color:var(--lime);color:var(--lime);margin-bottom:20px">Resultados reales</span>
+      <h2 class="reveal">Números que hablan por sí solos</h2>
+      <p class="reveal" style="color:rgba(255,255,255,.6);margin-bottom:64px">Métricas promedio de nuestras implementaciones en empresas B2B en los primeros 90 días.</p>
+      <div class="stats-grid">
+        <div class="stat-card reveal">
+          <span class="stat-num" data-target="200">0</span><span class="stat-suffix">%+</span>
+          <p class="stat-label">Incremento en generación de leads calificados</p>
+        </div>
+        <div class="stat-card reveal reveal-delay-1">
+          <span class="stat-num" data-target="60">0</span><span class="stat-suffix">%</span>
+          <p class="stat-label">Reducción de tiempo en tareas operativas manuales</p>
+        </div>
+        <div class="stat-card reveal reveal-delay-2">
+          <span class="stat-num" data-target="3">0</span><span class="stat-suffix">×</span>
+          <p class="stat-label">Retorno sobre la inversión en marketing digital</p>
+        </div>
+        <div class="stat-card reveal reveal-delay-3">
+          <span class="stat-num" data-target="24">0</span><span class="stat-suffix">/7</span>
+          <p class="stat-label">Atención al cliente con agentes IA activos</p>
+        </div>
+      </div>
+      <div class="results-highlight reveal" style="margin-top:56px">
+        <h3>¿Listo para ser la próxima historia de éxito?</h3>
+        <p>El diagnóstico gratuito es el primer paso. Sin compromiso, sin letra pequeña.</p>
+        <a href="#" class="btn btn-lime btn-lg" onclick="Calendly.initPopupWidget({url:'https://calendly.com/markketing-nat/30min'});return false;">Agendar diagnóstico gratuito →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     LEAD CAPTURE
+══════════════════════════════════════ -->
+<section id="contacto" class="section">
+  <div class="container">
+    <div class="capture-wrapper">
+      <div class="capture-text reveal">
+        <span class="tag accent">Oferta de entrada</span>
+        <h2>Diagnóstico estratégico gratuito de 30 min</h2>
+        <p>Una sesión enfocada en entender tu empresa y mostrarte exactamente cómo la IA puede transformar tus resultados. Sin venta agresiva, solo valor real.</p>
+        <div class="capture-perks">
+          <div class="capture-perk">
+            <div class="capture-perk-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <span>Análisis de tu funnel actual (o punto de partida)</span>
+          </div>
+          <div class="capture-perk">
+            <div class="capture-perk-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <span>Identificación de las 3 mayores oportunidades con IA</span>
+          </div>
+          <div class="capture-perk">
+            <div class="capture-perk-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <span>Hoja de ruta inicial personalizada para tu empresa</span>
+          </div>
+          <div class="capture-perk">
+            <div class="capture-perk-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <span>Sin costo, sin compromiso — 100% acción de valor</span>
+          </div>
+        </div>
+        <div style="margin-top:36px;padding:24px;background:var(--sky);border-radius:var(--radius-md);border:1px solid var(--border)">
+          <p style="font-weight:700;color:var(--navy);font-size:1rem;margin-bottom:4px">📅 ¿Prefieres agendar directamente?</p>
+          <p style="font-size:.88rem;color:rgba(255,255,255,.55);margin-bottom:0">Elige el horario que mejor te convenga.</p>
+          <a href="#" onclick="Calendly.initPopupWidget({url:'https://calendly.com/markketing-nat/30min'});return false;"
+             class="btn btn-primary" style="margin-top:12px">
+            📅 Ver disponibilidad y agendar
+          </a>
+        </div>
+        <div style="margin-top:16px;padding:24px;background:var(--sky);border-radius:var(--radius-md);border:1px solid var(--border)">
+          <p style="font-weight:700;color:var(--navy);font-size:1rem;margin-bottom:4px">💬 ¿Prefieres WhatsApp?</p>
+          <a href="https://wa.me/51954470307?text=Hola%2C%20quiero%20mi%20diagn%C3%B3stico%20gratuito%20con%20Markketing.nat"
+             target="_blank" rel="noopener"
+             class="btn btn-primary" style="margin-top:12px;background:#25D366;box-shadow:0 4px 20px rgba(37,211,102,.35)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.855L.057 23.885a.5.5 0 0 0 .602.619l6.204-1.629A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 0 1-5.025-1.381l-.36-.214-3.732.98.997-3.646-.235-.374A9.818 9.818 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
+            Escríbenos por WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="capture-form-box reveal reveal-delay-2">
+        <h3>Solicita tu sesión gratuita</h3>
+        <p class="form-subtitle">Completa el formulario y te contactamos en menos de 24 horas.</p>
+        <div id="formSuccess" class="form-success">
+          <div class="success-icon">🎉</div>
+          <h3>¡Solicitud recibida!</h3>
+          <p>Te contactaremos en las próximas 24 horas para agendar tu diagnóstico. Revisa también tu WhatsApp.</p>
+          <a href="https://wa.me/51954470307" target="_blank" class="btn btn-primary" style="margin-top:20px">Confirmar por WhatsApp</a>
+        </div>
+        <form id="leadForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nombre">Nombre completo *</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required/>
+            </div>
+            <div class="form-group">
+              <label for="empresa">Empresa *</label>
+              <input type="text" id="empresa" name="empresa" placeholder="Nombre de tu empresa" required/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email corporativo *</label>
+            <input type="email" id="email" name="email" placeholder="tu@empresa.com" required/>
+          </div>
+          <div class="form-group">
+            <label for="whatsapp">WhatsApp (con código de país) *</label>
+            <input type="tel" id="whatsapp" name="whatsapp" placeholder="+51 987 654 321" required/>
+          </div>
+          <div class="form-group">
+            <label for="servicio">¿Qué servicio te interesa más? *</label>
+            <select id="servicio" name="servicio" required>
+              <option value="" disabled selected>Selecciona una opción</option>
+              <optgroup label="Marketing Digital">
+                <option value="contenido-ia">Creación de Contenido con IA</option>
+                <option value="funnels">Funnels de Venta Automáticos</option>
+                <option value="rrss">Gestión de Redes Sociales</option>
+              </optgroup>
+              <optgroup label="Herramientas IA">
+                <option value="agentes">Agentes IA Personalizados</option>
+                <option value="automatizaciones">Automatizaciones IA</option>
+                <option value="apps">Aplicaciones IA a Medida</option>
+              </optgroup>
+              <optgroup label="Servicios B2B">
+                <option value="consultoria">Consultoría de Negocios Digitales</option>
+                <option value="frontend-backend">Diseño Frontend y Backend</option>
+                <option value="transformacion">Transformación y Sostenibilidad</option>
+              </optgroup>
+              <option value="todos">Quiero conocer todo</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="mensaje">¿Cuál es tu mayor desafío actual? (Opcional)</label>
+            <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos brevemente qué quieres lograr o mejorar..."></textarea>
+          </div>
+          <button type="submit" class="form-submit" id="formBtn">Solicitar diagnóstico gratuito →</button>
+          <div class="form-footer">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            Tus datos están seguros. No spam, nunca.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     FAQ
+══════════════════════════════════════ -->
+<section id="faq" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="tag">Preguntas frecuentes</span>
+      <h2>Todo lo que necesitas saber</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item reveal">
+        <button class="faq-question">
+          ¿Necesito conocimientos técnicos para implementar estos servicios?
+          <span class="faq-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+        </button>
+        <div class="faq-answer"><div class="faq-answer-inner">No. Nosotros nos encargamos de toda la parte técnica. Trabajamos contigo en sesiones colaborativas donde tú aportas el conocimiento de tu negocio y nosotros aportamos la tecnología. Al final, te entregamos el sistema funcionando y te formamos para gestionarlo.</div></div>
+      </div>
+      <div class="faq-item reveal reveal-delay-1">
+        <button class="faq-question">
+          ¿Cuánto tiempo tarda en ver resultados?
+          <span class="faq-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+        </button>
+        <div class="faq-answer"><div class="faq-answer-inner">Los primeros resultados (leads capturados, automatizaciones activas) se ven entre la semana 1 y 2 de implementación. Los resultados de crecimiento sostenido y ROI consolidado se perciben entre los 30 y 90 días, dependiendo del servicio contratado.</div></div>
+      </div>
+      <div class="faq-item reveal reveal-delay-1">
+        <button class="faq-question">
+          ¿Funciona para mi industria o tipo de empresa?
+          <span class="faq-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+        </button>
+        <div class="faq-answer"><div class="faq-answer-inner">Trabajamos principalmente con empresas B2B en etapa de crecimiento que buscan digitalizar y escalar sus operaciones. Hemos tenido casos de éxito en sectores como servicios profesionales, tecnología, educación, salud y manufactura. El diagnóstico gratuito nos permite evaluar si somos el match perfecto para ti.</div></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-question">
+          ¿Qué diferencia a Markketing.nat de otras agencias de marketing?
+          <span class="faq-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+        </button>
+        <div class="faq-answer"><div class="faq-answer-inner">A diferencia de las agencias tradicionales, no solo gestionamos tu marketing: construimos el sistema completo de captación, nurturing y conversión con IA. Esto significa que la inversión crece en valor con el tiempo, en lugar de depender continuamente de tu presupuesto publicitario. Entregamos tecnología + estrategia + acompañamiento.</div></div>
+      </div>
+      <div class="faq-item reveal reveal-delay-1">
+        <button class="faq-question">
+          ¿Qué pasa después del diagnóstico gratuito?
+          <span class="faq-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+        </button>
+        <div class="faq-answer"><div class="faq-answer-inner">Te presentamos un informe con las oportunidades identificadas y una propuesta personalizada. Si decides avanzar, acordamos el plan de trabajo. Si no es el momento, te quedas con el análisis gratuitamente, sin ninguna obligación. No hay presión ni seguimiento agresivo.</div></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-question">
+          ¿Ofrecen garantía de resultados?
+          <span class="faq-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+        </button>
+        <div class="faq-answer"><div class="faq-answer-inner">Sí. Ofrecemos una garantía de satisfacción de 30 días en todos nuestros proyectos. Si en ese período no ves avances medibles según los KPIs acordados, revisamos el plan sin costo adicional hasta lograrlo. Nuestro éxito está directamente atado al tuyo.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     FOOTER
+══════════════════════════════════════ -->
+<footer id="footer">
+  <div class="footer-main">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <img src="logo.png" alt="Markketing.nat" style="height:38px;width:38px;border-radius:8px"/>
+            <span class="nav-logo-text">Markketing.nat</span>
+          </div>
+          <p style="margin-top:16px">Consultoría de marketing digital B2B con inteligencia artificial. Transformamos empresas para que crezcan de forma sostenible.</p>
+          <div class="footer-social" style="margin-top:20px">
+            <!-- Instagram -->
+            <a href="https://instagram.com/markketing_nat" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/showcase/markketing-nat" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <!-- WhatsApp -->
+            <a href="https://wa.me/51954470307" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.855L.057 23.885a.5.5 0 0 0 .602.619l6.204-1.629A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 0 1-5.025-1.381l-.36-.214-3.732.98.997-3.646-.235-.374A9.818 9.818 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
+            </a>
+            <!-- Email -->
+            <a href="mailto:redes@markketingnat.com" aria-label="Email">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Servicios</h4>
+          <ul>
+            <li><a href="#servicios">Creación de Contenido IA</a></li>
+            <li><a href="#servicios">Funnels Automáticos</a></li>
+            <li><a href="#servicios">Agentes IA</a></li>
+            <li><a href="#servicios">Automatizaciones</a></li>
+            <li><a href="#servicios">Consultoría B2B</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Empresa</h4>
+          <ul>
+            <li><a href="#proceso">Cómo trabajamos</a></li>
+            <li><a href="#resultados">Resultados</a></li>
+            <li><a href="#faq">Preguntas frecuentes</a></li>
+            <li><a href="mailto:redes@markketingnat.com">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="mailto:redes@markketingnat.com">redes@markketingnat.com</a></li>
+            <li><a href="https://wa.me/51954470307" target="_blank">+51 954 470 307</a></li>
+            <li><a href="https://instagram.com/markketing_nat" target="_blank">@markketing_nat</a></li>
+            <li><a href="https://www.linkedin.com/showcase/markketing-nat" target="_blank">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="footer-bottom">
+      <p>© 2026 Markketing.nat. Todos los derechos reservados.</p>
+      <div style="display:flex;gap:24px">
+        <a href="#">Política de privacidad</a>
+        <a href="#">Términos de uso</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

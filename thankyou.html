@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>¡Gracias! Tu diagnóstico está confirmado — Markketing.nat</title>
+  <meta name="robots" content="noindex,nofollow"/>
+  <link rel="icon" type="image/png" href="logo.png"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <style>
+    body { min-height: 100vh; display: flex; flex-direction: column; }
+    .ty-page {
+      flex: 1; display: flex; align-items: center; justify-content: center;
+      background: var(--bg-gray); padding: 40px 24px;
+    }
+    .ty-card {
+      background: var(--white); border-radius: var(--radius-lg);
+      padding: 64px 56px; max-width: 620px; width: 100%;
+      text-align: center; box-shadow: var(--shadow-md);
+      border: 1px solid var(--border);
+    }
+    .ty-logo { margin: 0 auto 32px; }
+    .ty-logo img { height: 56px; width: 56px; border-radius: 12px; margin: 0 auto; }
+    .ty-icon {
+      width: 80px; height: 80px; border-radius: 50%;
+      background: var(--lime); margin: 0 auto 28px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 2.2rem; animation: pop-in 0.5s cubic-bezier(0.34,1.56,0.64,1) both;
+    }
+    @keyframes pop-in {
+      from { transform: scale(0); opacity: 0; }
+      to   { transform: scale(1); opacity: 1; }
+    }
+    .ty-card h1 { font-size: 2rem; margin-bottom: 16px; }
+    .ty-card > p { font-size: 1.05rem; margin-bottom: 36px; max-width: 440px; margin-left: auto; margin-right: auto; }
+    .ty-steps {
+      background: var(--sky); border-radius: var(--radius-md);
+      padding: 28px 32px; text-align: left; margin-bottom: 36px;
+    }
+    .ty-steps h3 { font-size: 1rem; margin-bottom: 16px; color: var(--navy); }
+    .ty-step { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 16px; }
+    .ty-step:last-child { margin-bottom: 0; }
+    .ty-step-num {
+      width: 26px; height: 26px; border-radius: 50%;
+      background: var(--purple); color: var(--white);
+      font-size: 0.78rem; font-weight: 700; flex-shrink: 0;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .ty-step p { font-size: 0.92rem; margin: 0; }
+    .ty-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    @media(max-width:480px) {
+      .ty-card { padding: 40px 24px; }
+      .ty-actions { flex-direction: column; }
+      .ty-actions .btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Minimal nav -->
+<nav id="navbar" class="scrolled">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <img src="logo.png" alt="Markketing.nat"/>
+      <span class="nav-logo-text">Markketing.nat</span>
+    </a>
+  </div>
+</nav>
+
+<div class="ty-page" style="padding-top:88px">
+  <div class="ty-card">
+    <div class="ty-icon">🎯</div>
+    <h1>¡Tu solicitud está en camino!</h1>
+    <p>Hemos recibido tu interés en el diagnóstico estratégico gratuito. Uno de nuestros especialistas te contactará en <strong>menos de 24 horas</strong>.</p>
+
+    <div class="ty-steps">
+      <h3>¿Qué sucede ahora?</h3>
+      <div class="ty-step">
+        <div class="ty-step-num">1</div>
+        <p><strong>Revisamos tu perfil</strong> — Estudiamos tu empresa y sector antes de la sesión para llegar con insights reales.</p>
+      </div>
+      <div class="ty-step">
+        <div class="ty-step-num">2</div>
+        <p><strong>Te contactamos</strong> — Vía WhatsApp o email para confirmar fecha y hora de tu sesión de 30 minutos.</p>
+      </div>
+      <div class="ty-step">
+        <div class="ty-step-num">3</div>
+        <p><strong>Diagnóstico de valor</strong> — Identificamos las 3 oportunidades más grandes de tu empresa con IA. 100% gratis.</p>
+      </div>
+    </div>
+
+    <div class="ty-actions">
+      <a href="https://wa.me/51954470307?text=Hola%2C%20acabo%20de%20solicitar%20mi%20diagn%C3%B3stico%20gratuito%20en%20Markketing.nat"
+         target="_blank" rel="noopener"
+         class="btn btn-primary" style="background:#25D366;box-shadow:0 4px 20px rgba(37,211,102,.35)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.855L.057 23.885a.5.5 0 0 0 .602.619l6.204-1.629A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 0 1-5.025-1.381l-.36-.214-3.732.98.997-3.646-.235-.374A9.818 9.818 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
+        Confirmar por WhatsApp
+      </a>
+      <a href="index.html" class="btn btn-secondary">Volver al inicio</a>
+    </div>
+  </div>
+</div>
+
+<!-- Minimal footer -->
+<footer style="background:var(--navy);padding:20px;text-align:center">
+  <p style="color:rgba(255,255,255,0.4);font-size:0.85rem">© 2026 Markketing.nat — <a href="mailto:redes@markketingnat.com" style="color:var(--lime)">redes@markketingnat.com</a></p>
+</footer>
+
+<script>
+  // Navbar scroll
+  document.getElementById('navbar').classList.add('scrolled');
+</script>
+</body>
+</html>
